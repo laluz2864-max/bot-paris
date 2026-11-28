@@ -372,10 +372,12 @@
  },
  "20261128-1937-1": {
   "debut": true,
-  "jalon": "Nice 2-1 Troyes"
+  "jalon": "Nice 4-1 Troyes",
+  "fini": "gagne"
  },
  "20261128-1937-2": {
   "debut": true,
-  "jalon": "Paris Saint-Germain 1-0 Lorient"
+  "jalon": "Paris Saint-Germain 2-0 Lorient",
+  "fini": "gagne"
  }
 }
