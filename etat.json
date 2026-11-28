@@ -359,6 +359,15 @@
  },
  "20261128-1637-1": {
   "debut": true,
-  "jalon": "Angers 1-0 Lens"
+  "jalon": "Angers 2-5 Lens",
+  "fini": "gagne"
+ },
+ "20261128-1737-1": {
+  "debut": true,
+  "jalon": "Rosenborg 2-1 Molde"
+ },
+ "20261128-1737-2": {
+  "debut": true,
+  "jalon": "Elche 1-3 Atlético Madrid"
  }
 }
