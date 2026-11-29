@@ -409,5 +409,13 @@
   "jalon": "Antwerp 0-1 Anderlecht"
  },
  "20261129-1537-1": {},
- "20261129-1637-1": {}
+ "20261129-1637-1": {},
+ "20261129-1737-1": {
+  "debut": true,
+  "jalon": "AS Roma 3-0 Monza"
+ },
+ "20261129-1837-1": {
+  "debut": true,
+  "jalon": "Gil Vicente 0-0 Estoril"
+ }
 }
