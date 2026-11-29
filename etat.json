@@ -381,6 +381,7 @@
   "fini": "gagne"
  },
  "20261128-2137-1": {
-  "debut": true
+  "debut": true,
+  "fini": "perdu"
  }
 }
