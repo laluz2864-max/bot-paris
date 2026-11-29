@@ -396,15 +396,18 @@
  },
  "20261129-1437-2": {
   "debut": true,
-  "jalon": "AJ Auxerre 0-2 Marseille"
+  "jalon": "AJ Auxerre 0-2 Marseille",
+  "fini": "gagne"
  },
  "20261129-1437-1": {
   "debut": true,
-  "jalon": "Sassuolo 0-0 Napoli"
+  "jalon": "Sassuolo 0-0 Napoli",
+  "fini": "perdu"
  },
  "20261129-1537-2": {
   "debut": true,
-  "jalon": "Antwerp 0-0 Anderlecht"
+  "jalon": "Antwerp 0-1 Anderlecht"
  },
- "20261129-1537-1": {}
+ "20261129-1537-1": {},
+ "20261129-1637-1": {}
 }
