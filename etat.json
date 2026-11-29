@@ -428,12 +428,14 @@
   "jalon": "NEC Nijmegen 0-1 FC Twente"
  },
  "20261129-2037-1": {
-  "debut": true
+  "debut": true,
+  "fini": "perdu"
  },
  "20261129-2137-1": {
   "debut": true
  },
  "20261129-2137-2": {
-  "debut": true
+  "debut": true,
+  "fini": "gagne"
  }
 }
