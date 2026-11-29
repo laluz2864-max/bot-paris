@@ -417,5 +417,15 @@
  "20261129-1837-1": {
   "debut": true,
   "jalon": "Gil Vicente 0-0 Estoril"
- }
+ },
+ "20261129-1937-1": {
+  "debut": true,
+  "jalon": "Coritiba 1-2 Flamengo",
+  "fini": "perdu"
+ },
+ "20261129-1937-2": {
+  "debut": true,
+  "jalon": "NEC Nijmegen 0-1 FC Twente"
+ },
+ "20261129-2037-1": {}
 }
