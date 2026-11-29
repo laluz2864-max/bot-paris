@@ -391,6 +391,15 @@
  },
  "20261129-1237-1": {
   "debut": true,
-  "jalon": "TSV Eintracht Braunschweig 0-0 VfL Wolfsburg"
+  "jalon": "TSV Eintracht Braunschweig 1-1 VfL Wolfsburg",
+  "fini": "perdu"
+ },
+ "20261129-1437-2": {
+  "debut": true,
+  "jalon": "AJ Auxerre 0-1 Marseille"
+ },
+ "20261129-1437-1": {
+  "debut": true,
+  "jalon": "Sassuolo 0-0 Napoli"
  }
 }
