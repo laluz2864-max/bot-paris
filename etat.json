@@ -389,5 +389,8 @@
   "jalon": "Yokohama F. Marinos 1-1 FC Tokyo",
   "fini": "perdu"
  },
- "20261129-1237-1": {}
+ "20261129-1237-1": {
+  "debut": true,
+  "jalon": "TSV Eintracht Braunschweig 0-0 VfL Wolfsburg"
+ }
 }
