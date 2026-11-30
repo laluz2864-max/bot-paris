@@ -441,6 +441,11 @@
  },
  "20261130-1737-1": {
   "debut": true,
-  "jalon": "Lecce 1-2 Atalanta"
+  "jalon": "Lecce 1-2 Atalanta",
+  "fini": "gagne"
+ },
+ "20261130-1937-1": {
+  "debut": true,
+  "jalon": "Cagliari 0-1 AC Milan"
  }
 }
