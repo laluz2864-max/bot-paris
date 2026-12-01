@@ -453,5 +453,7 @@
   "jalon": "Casa Pia 1-1 Braga",
   "fini": "perdu"
  },
- "20261130-2137-1": {}
+ "20261130-2137-1": {
+  "debut": true
+ }
 }
