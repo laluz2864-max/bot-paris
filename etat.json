@@ -478,5 +478,10 @@
  "20261202-2137-1": {
   "debut": true,
   "fini": "gagne"
+ },
+ "20261203-1437-1": {
+  "debut": true,
+  "jalon": "Al Taawoun 2-1 Abha",
+  "fini": "perdu"
  }
 }
