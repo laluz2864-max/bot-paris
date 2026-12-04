@@ -493,6 +493,15 @@
  },
  "20261204-1737-1": {
   "debut": true,
-  "jalon": "Arminia Bielefeld 0-0 Dynamo Dresden"
+  "jalon": "Arminia Bielefeld 0-0 Dynamo Dresden",
+  "fini": "perdu"
+ },
+ "20261204-1937-1": {
+  "debut": true,
+  "jalon": "Annecy 0-0 Stade Laval"
+ },
+ "20261204-1937-2": {
+  "debut": true,
+  "jalon": "Dijon FCO 0-0 Sochaux"
  }
 }
