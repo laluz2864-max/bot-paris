@@ -503,18 +503,20 @@
  },
  "20261204-1937-2": {
   "debut": true,
-  "jalon": "Dijon FCO 0-0 Sochaux"
+  "jalon": "Dijon FCO 0-0 Sochaux",
+  "fini": "perdu"
  },
  "20261204-1937-3": {
   "debut": true,
-  "jalon": "Toulouse 0-2 Paris Saint-Germain"
+  "jalon": "Toulouse 0-2 Paris Saint-Germain",
+  "fini": "gagne"
  },
  "20261204-2037-1": {
   "debut": true,
-  "jalon": "Alavés 1-0 Espanyol"
+  "jalon": "Alavés 1-1 Espanyol"
  },
  "20261204-2037-2": {
   "debut": true,
-  "jalon": "Sheffield United 1-0 West Ham United"
+  "jalon": "Sheffield United 1-1 West Ham United"
  }
 }
