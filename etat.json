@@ -513,10 +513,12 @@
  },
  "20261204-2037-1": {
   "debut": true,
-  "jalon": "Alavés 1-1 Espanyol"
+  "jalon": "Alavés 2-2 Espanyol",
+  "fini": "perdu"
  },
  "20261204-2037-2": {
   "debut": true,
-  "jalon": "Sheffield United 1-1 West Ham United"
+  "jalon": "Sheffield United 1-1 West Ham United",
+  "fini": "gagne"
  }
 }
