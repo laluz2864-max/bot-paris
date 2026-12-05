@@ -549,8 +549,13 @@
  },
  "20261205-1637-1": {
   "debut": true,
-  "jalon": "AGF 1-2 Randers FC"
+  "jalon": "AGF 2-2 Randers FC",
+  "fini": "perdu"
  },
  "20261205-1737-1": {},
- "20261205-1737-2": {}
+ "20261205-1737-2": {},
+ "20261205-1837-1": {
+  "debut": true,
+  "jalon": "Santa Clara 0-0 FC Porto"
+ }
 }
