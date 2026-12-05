@@ -561,14 +561,16 @@
  },
  "20261205-1937-2": {
   "debut": true,
-  "jalon": "Paris FC 0-0 Le Mans"
+  "jalon": "Paris FC 0-0 Le Mans",
+  "fini": "perdu"
  },
  "20261205-1937-1": {
   "debut": true,
-  "jalon": "Saint-Étienne 0-0 AS Nancy Lorraine"
+  "jalon": "Saint-Étienne 0-0 AS Nancy Lorraine",
+  "fini": "gagne"
  },
  "20261205-2037-1": {
   "debut": true,
-  "jalon": "Braga 0-0 Arouca"
+  "jalon": "Braga 3-2 Arouca"
  }
 }
