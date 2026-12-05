@@ -556,6 +556,19 @@
  "20261205-1737-2": {},
  "20261205-1837-1": {
   "debut": true,
-  "jalon": "Santa Clara 0-1 FC Porto"
+  "jalon": "Santa Clara 2-2 FC Porto",
+  "fini": "perdu"
+ },
+ "20261205-1937-2": {
+  "debut": true,
+  "jalon": "Paris FC 0-0 Le Mans"
+ },
+ "20261205-1937-1": {
+  "debut": true,
+  "jalon": "Saint-Étienne 0-0 AS Nancy Lorraine"
+ },
+ "20261205-2037-1": {
+  "debut": true,
+  "jalon": "Braga 0-0 Arouca"
  }
 }
