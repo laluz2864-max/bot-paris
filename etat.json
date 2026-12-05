@@ -527,6 +527,20 @@
   "fini": "gagne"
  },
  "20261205-1337-1": {},
- "20261205-1437-2": {},
- "20261205-1437-1": {}
+ "20261205-1437-2": {
+  "debut": true,
+  "jalon": "SC Freiburg 1-1 TSG Hoffenheim"
+ },
+ "20261205-1437-1": {
+  "debut": true,
+  "jalon": "RB Leipzig 1-1 Mainz"
+ },
+ "20261205-1537-1": {
+  "debut": true,
+  "jalon": "Aston Villa 0-1 Crystal Palace"
+ },
+ "20261205-1537-2": {
+  "debut": true,
+  "jalon": "Rayo Vallecano 0-0 Levante"
+ }
 }
