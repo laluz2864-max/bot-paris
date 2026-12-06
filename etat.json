@@ -584,12 +584,16 @@
  },
  "20261206-1337-1": {
   "debut": true,
-  "jalon": "Osasuna 2-0 Elche"
+  "jalon": "Osasuna 2-0 Elche",
+  "fini": "gagne"
  },
  "20261206-1337-2": {},
  "20261206-1437-2": {
   "debut": true,
-  "jalon": "Troyes 0-0 Lyon"
+  "jalon": "Troyes 0-2 Lyon"
  },
- "20261206-1437-1": {}
+ "20261206-1437-1": {
+  "debut": true,
+  "jalon": "Schalke 04 0-1 Borussia Dortmund"
+ }
 }
