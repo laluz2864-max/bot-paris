@@ -595,7 +595,9 @@
  },
  "20261206-1437-1": {
   "debut": true,
-  "jalon": "Schalke 04 0-1 Borussia Dortmund"
+  "jalon": "Schalke 04 0-1 Borussia Dortmund",
+  "fini": "gagne"
  },
- "20261206-1637-1": {}
+ "20261206-1637-1": {},
+ "20261206-1737-1": {}
 }
