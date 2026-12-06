@@ -590,10 +590,12 @@
  "20261206-1337-2": {},
  "20261206-1437-2": {
   "debut": true,
-  "jalon": "Troyes 0-2 Lyon"
+  "jalon": "Troyes 1-2 Lyon",
+  "fini": "perdu"
  },
  "20261206-1437-1": {
   "debut": true,
   "jalon": "Schalke 04 0-1 Borussia Dortmund"
- }
+ },
+ "20261206-1637-1": {}
 }
