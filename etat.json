@@ -630,14 +630,17 @@
  },
  "20261208-1937-1": {
   "debut": true,
-  "jalon": "Swansea City 0-2 Bolton Wanderers"
+  "jalon": "Swansea City 1-2 Bolton Wanderers",
+  "fini": "perdu"
  },
  "20261208-2037-2": {
   "debut": true,
-  "jalon": "Aston Villa 1-0 Paris Saint-Germain"
+  "jalon": "Aston Villa 1-1 Paris Saint-Germain",
+  "fini": "perdu"
  },
  "20261208-2037-1": {
   "debut": true,
-  "jalon": "AS Roma 0-0 Sporting CP"
+  "jalon": "AS Roma 0-0 Sporting CP",
+  "fini": "perdu"
  }
 }
