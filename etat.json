@@ -659,10 +659,11 @@
  },
  "20261209-1937-1": {
   "debut": true,
-  "jalon": "Palermo 2-1 Cremonese"
+  "jalon": "Palermo 2-2 Cremonese",
+  "fini": "perdu"
  },
  "20261209-2037-1": {
   "debut": true,
-  "jalon": "Liverpool 0-0 FC Porto"
+  "jalon": "Liverpool 1-1 FC Porto"
  }
 }
