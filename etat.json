@@ -649,6 +649,11 @@
  },
  "20261209-1437-1": {
   "debut": true,
-  "jalon": "[]"
+  "jalon": "[]",
+  "fini": "perdu"
+ },
+ "20261209-1737-1": {
+  "debut": true,
+  "jalon": "Slovan Bratislava 0-1 Shakhtar Donetsk"
  }
 }
