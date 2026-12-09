@@ -654,10 +654,15 @@
  },
  "20261209-1737-1": {
   "debut": true,
-  "jalon": "Slovan Bratislava 0-3 Shakhtar Donetsk"
+  "jalon": "Slovan Bratislava 0-3 Shakhtar Donetsk",
+  "fini": "gagne"
  },
  "20261209-1937-1": {
   "debut": true,
-  "jalon": "Palermo 1-0 Cremonese"
+  "jalon": "Palermo 2-1 Cremonese"
+ },
+ "20261209-2037-1": {
+  "debut": true,
+  "jalon": "Liverpool 0-0 FC Porto"
  }
 }
