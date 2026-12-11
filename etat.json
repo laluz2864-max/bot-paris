@@ -689,11 +689,20 @@
  },
  "20261211-1937-1": {
   "debut": true,
-  "jalon": "Stade Laval 2-0 Dunkerque"
+  "jalon": "Stade Laval 2-1 Dunkerque",
+  "fini": "perdu"
  },
  "20261211-1937-3": {
   "debut": true,
-  "jalon": "AS Nancy Lorraine 0-0 Clermont Foot"
+  "jalon": "AS Nancy Lorraine 1-1 Clermont Foot",
+  "fini": "perdu"
  },
- "20261211-1937-2": {}
+ "20261211-1937-2": {
+  "debut": true,
+  "jalon": "AJ Auxerre 0-1 Toulouse"
+ },
+ "20261211-2037-1": {
+  "debut": true,
+  "jalon": "Elche 0-0 Sevilla"
+ }
 }
