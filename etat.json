@@ -684,6 +684,16 @@
  },
  "20261211-1737-1": {
   "debut": true,
-  "jalon": "1. FC Magdeburg 0-0 1. FC Nürnberg"
- }
+  "jalon": "1. FC Magdeburg 1-1 1. FC Nürnberg",
+  "fini": "perdu"
+ },
+ "20261211-1937-1": {
+  "debut": true,
+  "jalon": "Stade Laval 2-0 Dunkerque"
+ },
+ "20261211-1937-3": {
+  "debut": true,
+  "jalon": "AS Nancy Lorraine 0-0 Clermont Foot"
+ },
+ "20261211-1937-2": {}
 }
