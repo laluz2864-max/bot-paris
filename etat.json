@@ -699,10 +699,12 @@
  },
  "20261211-1937-2": {
   "debut": true,
-  "jalon": "AJ Auxerre 0-1 Toulouse"
+  "jalon": "AJ Auxerre 1-1 Toulouse",
+  "fini": "perdu"
  },
  "20261211-2037-1": {
   "debut": true,
-  "jalon": "Elche 0-0 Sevilla"
+  "jalon": "Elche 0-0 Sevilla",
+  "fini": "gagne"
  }
 }
