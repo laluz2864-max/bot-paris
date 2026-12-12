@@ -712,5 +712,21 @@
   "jalon": "Cerezo Osaka 1-2 Machida Zelvia",
   "fini": "gagne"
  },
- "20261211-2137-2": {}
+ "20261211-2137-2": {},
+ "20261212-1237-1": {
+  "debut": true,
+  "jalon": "Preston North End 0-1 Middlesbrough"
+ },
+ "20261212-1237-2": {
+  "debut": true,
+  "jalon": "Queens Park Rangers 2-1 Watford"
+ },
+ "20261212-1237-3": {
+  "debut": true,
+  "jalon": "Neom SC 0-0 Al Taawoun"
+ },
+ "20261212-1337-1": {
+  "debut": true,
+  "jalon": "Pau 0-1 Saint-Étienne"
+ }
 }
