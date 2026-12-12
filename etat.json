@@ -715,18 +715,31 @@
  "20261211-2137-2": {},
  "20261212-1237-1": {
   "debut": true,
-  "jalon": "Preston North End 0-1 Middlesbrough"
+  "jalon": "Preston North End 1-3 Middlesbrough",
+  "fini": "gagne"
  },
  "20261212-1237-2": {
   "debut": true,
-  "jalon": "Queens Park Rangers 2-1 Watford"
+  "jalon": "Queens Park Rangers 3-2 Watford",
+  "fini": "gagne"
  },
  "20261212-1237-3": {
   "debut": true,
-  "jalon": "Neom SC 0-0 Al Taawoun"
+  "jalon": "Neom SC 0-0 Al Taawoun",
+  "fini": "perdu"
  },
  "20261212-1337-1": {
   "debut": true,
-  "jalon": "Pau 0-1 Saint-Étienne"
+  "jalon": "Pau 1-2 Saint-Étienne",
+  "fini": "perdu"
+ },
+ "20261212-1437-1": {
+  "debut": true,
+  "jalon": "VfB Stuttgart 0-0 1. FC Union Berlin"
+ },
+ "20261212-1437-2": {},
+ "20261212-1537-2": {
+  "jalon": "Stoke City 1-0 West Bromwich Albion",
+  "fini": "perdu"
  }
 }
