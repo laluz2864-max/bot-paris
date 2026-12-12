@@ -750,12 +750,21 @@
  },
  "20261212-1637-2": {
   "debut": true,
-  "jalon": "Al Nassr 1-1 Al Shabab"
+  "jalon": "Al Nassr 2-1 Al Shabab",
+  "fini": "gagne"
  },
  "20261212-1637-1": {
   "debut": true,
-  "jalon": "Paris Saint-Germain 2-0 Paris FC"
+  "jalon": "Paris Saint-Germain 2-0 Paris FC",
+  "fini": "gagne"
  },
  "20261212-1737-1": {},
- "20261212-1737-2": {}
+ "20261212-1737-2": {
+  "debut": true,
+  "jalon": "Manchester City 0-1 Chelsea"
+ },
+ "20261212-1837-1": {
+  "debut": true,
+  "jalon": "Rapid Vienna 0-0 SV Josko Ried"
+ }
 }
