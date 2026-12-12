@@ -735,11 +735,16 @@
  },
  "20261212-1437-1": {
   "debut": true,
-  "jalon": "VfB Stuttgart 0-0 1. FC Union Berlin"
+  "jalon": "VfB Stuttgart 2-0 1. FC Union Berlin"
  },
  "20261212-1437-2": {},
  "20261212-1537-2": {
   "jalon": "Stoke City 1-0 West Bromwich Albion",
   "fini": "perdu"
- }
+ },
+ "20261212-1537-1": {
+  "debut": true,
+  "jalon": "Villarreal 1-0 Rayo Vallecano"
+ },
+ "20261212-1637-2": {}
 }
