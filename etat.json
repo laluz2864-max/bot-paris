@@ -735,7 +735,8 @@
  },
  "20261212-1437-1": {
   "debut": true,
-  "jalon": "VfB Stuttgart 2-0 1. FC Union Berlin"
+  "jalon": "VfB Stuttgart 2-1 1. FC Union Berlin",
+  "fini": "gagne"
  },
  "20261212-1437-2": {},
  "20261212-1537-2": {
@@ -744,7 +745,17 @@
  },
  "20261212-1537-1": {
   "debut": true,
-  "jalon": "Villarreal 1-0 Rayo Vallecano"
+  "jalon": "Villarreal 2-0 Rayo Vallecano",
+  "fini": "gagne"
  },
- "20261212-1637-2": {}
+ "20261212-1637-2": {
+  "debut": true,
+  "jalon": "Al Nassr 1-1 Al Shabab"
+ },
+ "20261212-1637-1": {
+  "debut": true,
+  "jalon": "Paris Saint-Germain 2-0 Paris FC"
+ },
+ "20261212-1737-1": {},
+ "20261212-1737-2": {}
 }
