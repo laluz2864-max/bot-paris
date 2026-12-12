@@ -771,14 +771,16 @@
  },
  "20261212-1937-1": {
   "debut": true,
-  "jalon": "Como 0-1 Bologna"
+  "jalon": "Como 2-1 Bologna",
+  "fini": "gagne"
  },
  "20261212-1937-2": {
   "debut": true,
-  "jalon": "Brest 0-0 Troyes"
+  "jalon": "Brest 0-1 Troyes",
+  "fini": "perdu"
  },
  "20261212-2037-1": {
   "debut": true,
-  "jalon": "Gil Vicente 0-0 Sporting CP"
+  "jalon": "Gil Vicente 0-1 Sporting CP"
  }
 }
