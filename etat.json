@@ -761,10 +761,24 @@
  "20261212-1737-1": {},
  "20261212-1737-2": {
   "debut": true,
-  "jalon": "Manchester City 0-1 Chelsea"
+  "jalon": "Manchester City 3-3 Chelsea",
+  "fini": "perdu"
  },
  "20261212-1837-1": {
   "debut": true,
-  "jalon": "Rapid Vienna 0-0 SV Josko Ried"
+  "jalon": "Rapid Vienna 4-0 SV Josko Ried",
+  "fini": "gagne"
+ },
+ "20261212-1937-1": {
+  "debut": true,
+  "jalon": "Como 0-1 Bologna"
+ },
+ "20261212-1937-2": {
+  "debut": true,
+  "jalon": "Brest 0-0 Troyes"
+ },
+ "20261212-2037-1": {
+  "debut": true,
+  "jalon": "Gil Vicente 0-0 Sporting CP"
  }
 }
