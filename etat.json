@@ -785,6 +785,7 @@
   "fini": "gagne"
  },
  "20261212-2137-1": {
-  "debut": true
+  "debut": true,
+  "fini": "perdu"
  }
 }
